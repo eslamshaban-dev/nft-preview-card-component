@@ -61,8 +61,8 @@ and appears on hover:
 ```
 
 I also learned that images are `inline` by default, so they leave a small
-gap under them. `display: block` with `max-width: 100%` fixes that,
-and keeps images from overflowing their container.
+gap under them. `display: block` removes that gap. `width: 100%` makes
+the image fill its container, and `height: auto` keeps it from stretching.
 
 ### Continued development
 
