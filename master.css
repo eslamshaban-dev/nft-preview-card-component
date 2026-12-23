@@ -57,6 +57,7 @@ main {
 .nft-img {
   display: block;
   width: 100%;
+  height: auto;
 }
 
 .nft-img-link::after {
