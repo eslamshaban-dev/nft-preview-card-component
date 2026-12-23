@@ -11,7 +11,6 @@ This is a solution to the [NFT preview card component challenge on Frontend Ment
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 
 ## Overview
@@ -68,13 +67,6 @@ the image fill its container, and `height: auto` keeps it from stretching.
 
 I want to get more comfortable with `position` and pseudo-elements
 (`::before` and `::after`), and use them without help.
-
-### AI Collaboration
-
-I built the first version myself. Then I used Claude to review it.
-It explained the problems in my code and wrote the final version,
-including the hover overlay. I went through it line by line
-until I understood each part.
 
 ## Author
 
