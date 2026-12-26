@@ -130,6 +130,7 @@ main {
 .creator-img {
   display: block;
   width: 3.3rem;
+  height: auto;
   border: 1px solid var(--white);
   border-radius: 50%;
 }
