@@ -66,7 +66,7 @@ the image fill its container, and `height: auto` keeps it from stretching.
 ### Continued development
 
 I want to get more comfortable with `position` and pseudo-elements
-(`::before` and `::after`), and use them without help.
+(`::before` and `::after`).
 
 ## Author
 
